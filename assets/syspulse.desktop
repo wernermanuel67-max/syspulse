@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=SysPulse
+Comment=Native Linux Task Manager & Hardware Monitor
+Exec=syspulse
+Icon=utilities-system-monitor
+Terminal=false
+Type=Application
+Categories=System;Monitor;
+Keywords=task manager;monitor;cpu;ram;memory;temperature;sensors;processes;hwinfo;
